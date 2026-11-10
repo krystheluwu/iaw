@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Evidencias | Aplicaciones Web</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fuente Inter de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                            900: '#1e3a8a',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
+
+    <!-- Encabezado / Header Navbar -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center text-white shadow-md shadow-blue-500/20">
+                    <i class="fa-solid font-bold text-lg fa-code"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-slate-900 text-lg leading-tight">Portafolio Web</h1>
+                    <p class="text-xs text-slate-500 font-medium">Evidencias de Aprendizaje</p>
+                </div>
+            </div>
+
+            <!-- Navegación -->
+            <nav class="hidden md:flex space-x-6 text-sm font-medium text-slate-600">
+                <a href="#construye" class="hover:text-blue-600 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-hammer text-xs"></i> Construye
+                </a>
+                <a href="#implementa" class="hover:text-blue-600 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-rocket text-xs"></i> Implementa
+                </a>
+                <a href="#contacto" class="hover:text-blue-600 transition-colors flex items-center gap-2">
+                    <i class="fa-solid fa-user text-xs"></i> Alumno
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Héroe Principal / Hero Section -->
+    <section class="relative bg-gradient-to-b from-slate-900 via-indigo-950 to-slate-900 text-white py-16 px-4 sm:px-6 lg:px-8 text-center overflow-hidden">
+        <!-- Fondo decorativo con luces -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-blue-500/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="relative max-w-4xl mx-auto space-y-4">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-blue-500/10 text-blue-300 border border-blue-500/20">
+                <i class="fa-solid fa-laptop-code"></i> Programación Web
+            </span>
+            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+                Portafolio Digital de <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-300">Evidencias</span>
+            </h2>
+            <p class="text-slate-300 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
+                Recopilación estructurada de prácticas, ejercicios e implementación de proyectos desarrollados durante los submódulos profesionales de desarrollo web.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16 flex-grow w-full">
+
+        <!-- ========================================== -->
+        <!-- SECCIÓN 1: CONSTRUYE APLICACIONES WEB -->
+        <!-- ========================================== -->
+        <section id="construye" class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-4">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="p-2 bg-blue-100 text-blue-600 rounded-lg text-sm">
+                            <i class="fa-solid fa-layer-group"></i>
+                        </span>
+                        <h3 class="text-2xl font-bold text-slate-900">Construye Aplicaciones Web</h3>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1">Prácticas enfocadas en maquetación HTML, estilos CSS y lógica de frontend.</p>
+                </div>
+                <span class="self-start sm:self-auto px-3 py-1 text-xs font-semibold bg-slate-100 text-slate-600 rounded-full border border-slate-200">
+                    5 Prácticas Registradas
+                </span>
+            </div>
+
+            <!-- Grilla de Tarjetas para Construye -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Práctica 1 -->
+                <a href="practica1.html" class="group block glass-card p-6 rounded-2xl shadow-sm hover:shadow-md hover:border-blue-300 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-xl flex items-center justify-center font-bold text-lg group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+                            <i class="fa-brands fa-html5"></i>
+                        </div>
+                        <span class="text-xs text-slate-400 group-hover:text-blue-600 font-medium flex items-center gap-1">
+                            Abrir <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-lg group-hover:text-blue-600 transition-colors">Práctica 1</h4>
+                    <p class="text-slate-500 text-sm mt-1">Estructura básica HTML, etiquetas de texto, encabezados y listas.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                        <span>Archivo: <code class="text-slate-600 font-mono">practica1.html</code></span>
+                    </div>
+                </a>
+
+                <!-- Práctica Imagen -->
+                <a href="imagen.html" class="group block glass-card p-6 rounded-2xl shadow-sm hover:shadow-md hover:border-blue-300 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold text-lg group-hover:scale-110 group-hover:bg-emerald-600 group-hover:text-white transition-all">
+                            <i class="fa-regular fa-image"></i>
+                        </div>
+                        <span class="text-xs text-slate-400 group-hover:text-blue-600 font-medium flex items-center gap-1">
+                            Abrir <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-lg group-hover:text-blue-600 transition-colors">Imágenes y Galería</h4>
+                    <p class="text-slate-500 text-sm mt-1">Inclusión de elementos multimedia, atributos alt y optimización visual.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                        <span>Archivo: <code class="text-slate-600 font-mono">imagen.html</code></span>
+                    </div>
+                </a>
+
+                <!-- Práctica 2 -->
+                <a href="practica2.html" class="group block glass-card p-6 rounded-2xl shadow-sm hover:shadow-md hover:border-blue-300 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-indigo-50 text-indigo-600 rounded-xl flex items-center justify-center font-bold text-lg group-hover:scale-110 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+                            <i class="fa-brands fa-css3-alt"></i>
+                        </div>
+                        <span class="text-xs text-slate-400 group-hover:text-blue-600 font-medium flex items-center gap-1">
+                            Abrir <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-lg group-hover:text-blue-600 transition-colors">Práctica 2</h4>
+                    <p class="text-slate-500 text-sm mt-1">Formatos de tablas, enlaces hipertexto y hojas de estilo CSS.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                        <span>Archivo: <code class="text-slate-600 font-mono">practica2.html</code></span>
+                    </div>
+                </a>
+
+                <!-- Ejemplo 3 -->
+                <a href="ejemplo3.html" class="group block glass-card p-6 rounded-2xl shadow-sm hover:shadow-md hover:border-blue-300 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-amber-50 text-amber-600 rounded-xl flex items-center justify-center font-bold text-lg group-hover:scale-110 group-hover:bg-amber-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-cube"></i>
+                        </div>
+                        <span class="text-xs text-slate-400 group-hover:text-blue-600 font-medium flex items-center gap-1">
+                            Abrir <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-lg group-hover:text-blue-600 transition-colors">Ejemplo 3</h4>
+                    <p class="text-slate-500 text-sm mt-1">Diseño de formularios, validación de entradas y controles HTML5.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                        <span>Archivo: <code class="text-slate-600 font-mono">ejemplo3.html</code></span>
+                    </div>
+                </a>
+
+                <!-- Blabla 4 -->
+                <a href="blabla4.html" class="group block glass-card p-6 rounded-2xl shadow-sm hover:shadow-md hover:border-blue-300 transition-all duration-300">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center font-bold text-lg group-hover:scale-110 group-hover:bg-purple-600 group-hover:text-white transition-all">
+                            <i class="fa-solid fa-code-merge"></i>
+                        </div>
+                        <span class="text-xs text-slate-400 group-hover:text-blue-600 font-medium flex items-center gap-1">
+                            Abrir <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </span>
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-lg group-hover:text-blue-600 transition-colors">Práctica 4</h4>
+                    <p class="text-slate-500 text-sm mt-1">Maquetación responsiva con Flexbox y Grid Layout.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
+                        <span>Archivo: <code class="text-slate-600 font-mono">blabla4.html</code></span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- SECCIÓN 2: IMPLEMENTA APLICACIONES WEB -->
+        <!-- ========================================== -->
+        <section id="implementa" class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-4">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="p-2 bg-indigo-100 text-indigo-600 rounded-lg text-sm">
+                            <i class="fa-solid fa-cloud-arrow-up"></i>
+                        </span>
+                        <h3 class="text-2xl font-bold text-slate-900">Implementa Aplicaciones Web</h3>
+                    </div>
+                    <p class="text-slate-500 text-sm mt-1">Despliegue de aplicaciones, servidores, bases de datos y alojamiento en la nube.</p>
+                </div>
+                <span class="self-start sm:self-auto px-3 py-1 text-xs font-semibold bg-slate-100 text-slate-600 rounded-full border border-slate-200">
+                    Próximas Entregas
+                </span>
+            </div>
+
+            <!-- Grilla de Tarjetas para Implementa -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- Placeholder 1: Servidor Web -->
+                <div class="glass-card p-6 rounded-2xl shadow-sm border border-dashed border-slate-300 relative overflow-hidden group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-slate-100 text-slate-500 rounded-xl flex items-center justify-center font-bold text-lg">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+                        <span class="px-2 py-0.5 text-[10px] uppercase font-bold tracking-wider bg-slate-100 text-slate-500 rounded">
+                            Próximamente
+                        </span>
+                    </div>
+                    <h4 class="font-bold text-slate-800 text-lg">Configuración de Host local</h4>
+                    <p class="text-slate-500 text-sm mt-1">Publicación y configuración en servidor local IIS/Apache.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 text-xs text-slate-400 font-mono">
+                        Modulo: Servidores Web
+                    </div>
+                </div>
+
+                <!-- Placeholder 2: Hosting Cloud -->
+                <div class="glass-card p-6 rounded-2xl shadow-sm border border-dashed border-slate-300 relative overflow-hidden group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-slate-100 text-slate-500 rounded-xl flex items-center justify-center font-bold text-lg">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <span class="px-2 py-0.5 text-[10px] uppercase font-bold tracking-wider bg-slate-100 text-slate-500 rounded">
+                            Próximamente
+                        </span>
+                    </div>
+                    <h4 class="font-bold text-slate-800 text-lg">Despliegue en Servidor Cloud</h4>
+                    <p class="text-slate-500 text-sm mt-1">Publicación de aplicación mediante GitHub Pages o Vercel.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 text-xs text-slate-400 font-mono">
+                        Modulo: Deployment Cloud
+                    </div>
+                </div>
+
+                <!-- Placeholder 3: BD Integración -->
+                <div class="glass-card p-6 rounded-2xl shadow-sm border border-dashed border-slate-300 relative overflow-hidden group">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 bg-slate-100 text-slate-500 rounded-xl flex items-center justify-center font-bold text-lg">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <span class="px-2 py-0.5 text-[10px] uppercase font-bold tracking-wider bg-slate-100 text-slate-500 rounded">
+                            Próximamente
+                        </span>
+                    </div>
+                    <h4 class="font-bold text-slate-800 text-lg">Conexión a Base de Datos</h4>
+                    <p class="text-slate-500 text-sm mt-1">Integración de formularios con almacenamiento remoto.</p>
+                    <div class="mt-4 pt-4 border-t border-slate-100 text-xs text-slate-400 font-mono">
+                        Modulo: Base de Datos
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer / Pie de Página -->
+    <footer id="contacto" class="bg-slate-900 text-white border-t border-slate-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-center">
+                
+                <!-- Datos Alumno -->
+                <div class="space-y-3 text-center md:text-left">
+                    <span class="text-xs uppercase tracking-widest text-blue-400 font-bold">Datos del Estudiante</span>
+                    
+                    <!-- Nombre Completo (Edita directamente aquí si es necesario) -->
+                    <div class="flex items-center justify-center md:justify-start gap-2 text-slate-200 font-semibold text-lg">
+                        <i class="fa-solid fa-user-graduate text-blue-400"></i>
+                        <span id="nombre-alumno">Krysthel Sofia Arias Loaiza</span>
+                    </div>
+
+                    <!-- Grupo (Edita directamente aquí si es necesario) -->
+                    <div class="flex items-center justify-center md:justify-start gap-2 text-slate-400 text-sm">
+                        <i class="fa-solid fa-users-rectangle text-indigo-400"></i>
+                        <span>Grupo: <strong id="grupo-alumno" class="text-slate-300 font-medium">5CPM - Programación</strong></span>
+                    </div>
+                </div>
+
+                <!-- Info de Submódulos -->
+                <div class="text-center space-y-1 text-slate-400 text-xs">
+                    <p class="font-semibold text-slate-300">Submódulos Evaluados:</p>
+                    <p>• Construye Aplicaciones Web</p>
+                    <p>• Implementa Aplicaciones Web</p>
+                </div>
+
+                <!-- Derechos / Redes -->
+                <div class="text-center md:text-right space-y-3">
+                    <div class="flex justify-center md:justify-end space-x-4 text-slate-400">
+                        <a href="#" class="hover:text-blue-400 transition-colors"><i class="fa-brands fa-github text-xl"></i></a>
+                        <a href="#" class="hover:text-blue-400 transition-colors"><i class="fa-solid fa-envelope text-xl"></i></a>
+                    </div>
+                    <p class="text-slate-500 text-xs">
+                        &copy; Portafolio de Evidencias Digitales. Todos los derechos reservados.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
