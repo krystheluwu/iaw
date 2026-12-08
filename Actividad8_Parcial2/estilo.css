@@ -1,0 +1,17 @@
+body {
+    font-family: Tahoma;
+    font-size: 14px;
+}
+section {
+    background: #FFC5D3;
+    max-width: 280px;
+    padding: 10px;
+}
+img {
+    width: 208px;
+}
+
+ul {
+    list-style: circle;
+}
+

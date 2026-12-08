@@ -1,0 +1,27 @@
+body {
+    padding: 0;
+    margin: 10px;
+    color: #000000;
+    font-family: Tahoma;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+td {
+    padding: 0;
+    background-image: url(images/tuntunsaurts.jpg);
+    background-size: cover; 
+    background-repeat: no-repeat;
+    width: 600px;     height: 180px; 
+}
+
+section {
+    margin-left: 240px;
+    margin-top: 35px;
+    margin-right: 20px;
+}
+.link {
+    color: blue;
+    float: right;
+}
+

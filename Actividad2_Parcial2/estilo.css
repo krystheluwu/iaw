@@ -1,0 +1,39 @@
+body {
+  font-family: 'Verdana', sans-serif;
+  background-color: #ffe6f0; 
+  color: #5c3d46; 
+  text-align: center;
+  padding: 30px;
+}
+h1 {
+  font-size: 34px;
+  color: #ff6b8b;
+}
+
+p {
+  font-size: 18px;
+  color: #885061;
+}
+.tarjeta {
+  background-color: #ffffff;
+  color: #5c3d46;
+  max-width: 350px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 20px;
+  border: 3px dashed #ffb6c1;
+}
+.tarjeta h2 {
+  font-size: 22px;
+  color: #b388ff;
+  margin-bottom: 10px;
+}
+
+.tarjeta p {
+  font-size: 16px;
+  color: #6c5ce7;
+}
+.madoka {
+  width: 120px;  
+  height: 120px;
+}
